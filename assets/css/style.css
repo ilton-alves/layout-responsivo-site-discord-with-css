@@ -1,0 +1,376 @@
+@import url('https://fonts.googleapis.com/css2?family=Luckiest+Guy&family=Open+Sans:wght@400;800&display=swap');
+*{
+   margin: 0;
+   padding: 0;
+   border: 0;
+   box-sizing: border-box;
+}
+body{
+   width: 100vw;
+   text-align: center;
+}
+h1, h2{
+   font-family: 'Luckiest Guy';
+   font-size: 2.5rem;
+   font-weight: 400px;
+   text-transform: uppercase;
+   letter-spacing: 5px;
+
+}
+h3, p{
+   font-family: 'Open Sans', sans-serif;
+}
+h1{
+   color: #FFF;
+   text-align: center;
+}
+h2, h3, p {
+   color: #23272A;
+}
+h3{
+   font-size: 1.5rem;
+   font-weight: 800px;
+}
+p{
+   font-size: 1rem;
+   font-weight: 400px;
+}
+/*>>>>> version_mobile <<<<<*/
+
+header{
+   background-image: url(../images/header-background-mobile.png);
+   width: 100%;
+   height: 100%;
+   padding: 1.5rem 1.5rem;
+
+   display: flex;
+   flex-direction: column;
+   justify-content: center;
+   align-content: center;
+   flex-wrap: wrap;
+
+   margin-left: auto;
+   margin-right: auto;
+   ;
+}
+header .header-content{
+   width: 70%;
+   max-width: 45rem;
+}
+header .header-content h1{
+   text-align: left;
+
+   width: 17.375rem;
+   margin-top: 3rem;
+   margin-bottom: 1.5rem;
+}
+header .header-content p{
+   color: white;
+   max-width: 100%;
+   margin: 1rem;
+   padding-right: 1rem;
+}
+
+/*>>>>> nav <<<<<*/
+
+.menu{
+   background-color: transparent;
+}
+.menu-list{
+   margin: 0;
+   padding: 24px 0;
+   
+}
+.menu-item{
+   display: flex;
+   flex-direction: column;
+   font-family: Arial, sans-serif;
+   flex-shrink: 1;
+   color: white;
+   font-weight: bold;
+   list-style: none;
+   text-decoration: none;
+   margin: 0 10px;
+   cursor: pointer;
+}
+.menu-item a{
+   background:white;
+   padding: .7rem .8rem;
+   border-radius: 20rem;
+   border: transparent;
+   text-decoration: none;
+   font-weight: 10px;
+   
+}
+.menu-list .menu-item:not(:last-child){
+   border: 1px solid;
+   padding: .7rem .8rem;
+   margin-bottom: .6rem;
+   border-radius: 20rem;
+   
+} 
+button{
+   cursor: pointer;
+}
+header .header-content .buttons{
+   width: 100%;
+   height: 3.56rem;
+   padding: 1rem 1rem;
+   border-radius: 1.75rem;
+}
+
+header .header-content .buttons button.download{
+   padding: .7rem 3.6rem;
+   background-color: #fff;
+   color: #23272a;
+   margin-bottom: .5rem;
+   border: 1px solid transparent;
+   border-radius: 16px;
+   
+}
+header .header-content .buttons button.navigation{
+   padding: .7rem 1.5rem;
+   background-color: #23272a;
+   color: #fff;
+   margin-bottom: .5rem;
+   border: 1px solid transparent;
+   border-radius: 16px;
+}
+/*>>>>> main <<<<<*/
+main{
+   margin: auto;
+}
+.masters{
+   width: 90%;
+   margin: auto;
+   
+   display: flex;
+   flex-direction: center;
+   flex-direction: column;
+   
+}  
+
+.servers-image,
+.channel,
+.channel-details,
+.channel-image,
+.members,
+.members-details,
+.menbers-image,
+.connection, 
+.connection-details,
+.connection-image{
+  margin-bottom: 1.69rem;
+}
+
+.servers-image img,
+.channel-image img,
+.menbers-image img,
+.connection-image img{
+  padding: 2rem;
+  height: 100%;
+  width: 100%;
+  object-fit: cover;
+}
+
+.servers-info h3,
+.channel-info h3,
+.members-info h3,
+.connection-info h3{
+   margin-top: 1rem;
+   margin-bottom: .2rem;
+}
+.servers-info p,
+.channel-info p,
+.members-info p,
+.connection-info p{
+   margin: 1.5rem;
+   display: flex;
+   text-align: center;
+}
+
+.channel,
+.members,
+.connection{
+   width: 100%;
+   margin: auto;
+   display: flex;
+   justify-content: center;
+   text-align: center;
+}
+
+.channel-details,
+.menbers-datails,
+.connection-details {
+   display: flex;
+   flex-direction: column;
+   justify-content: center;
+   align-content: center;
+   text-align: center;
+   flex-wrap: wrap;
+   width: 90%;
+}
+
+.channel,
+.connection {
+   background-color: #F6F6F6;
+}
+
+.connection h2{
+   margin-top: 1.69rem;
+   margin-bottom: 1.69rem;
+
+}
+
+
+footer {
+   display: flex;
+   flex-direction: column;
+   justify-content: center;
+   align-items: center;
+}
+
+footer svg {
+   width: 10.125rem;
+   height: 2.8125rem;
+}
+/*>>>>> version.web-developer <<<<<*/
+
+@media (min-width: 720px) {
+
+   h1 {
+      font-size: 2.5rem;
+   }
+   h2 {
+      font-size: 2.5rem;
+   }
+   h3 {
+      font-size: 2.5rem;
+      text-align: left;
+   }
+   header {
+      background: url('../images/header-background.png');
+      background-repeat: no-repeat;
+      background-size: auto;
+   }
+
+   header .header-content {
+      width: 100%;
+      margin-top: auto;
+      margin-bottom: auto;
+      margin-left: auto;
+      margin-right: auto;
+
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+   }
+   header .header-content h1, 
+   header .header-content p {
+      text-align: center;
+   }
+   header .header-content h1 {
+      width: 19.5625rem;
+      margin: 0;;
+   }
+   header .header-content .buttons button {
+      display: inline-block;
+      padding: 1.5rem 1.5rem;
+   }
+   header .header-content .buttons button.download {
+      width: auto;
+   }
+   header .header-content .header-buttons button.navigation {
+      margin-left: 1rem;
+      width: 17.56rem;
+   }
+   
+   .servers-info p,
+   .channel-details p,
+   .members-details p{
+      text-align: left;
+      margin: auto;
+      font-size: .8rem;
+   }
+   
+   .menu .menu-list .menu-item{
+      display: inline-flex;
+      flex-direction: column;
+      border: none;
+   }
+
+   .channel,
+   .connection{
+      background-color:#F6F6F6;
+
+   }
+   .servers,
+   .channel,
+   .members,
+   .connection {
+      display: flex;
+      flex-direction: row;
+      max-width: 100%;
+      height: 400px;
+      margin: auto;
+   }
+  
+   .servers .servers-image,
+   .members .members-details .members-image {
+      margin-right: 1rem;
+   }
+   .servers .servers-image img,
+   .connection .connection-details .channel-image img,
+   .channel .channel-details .channel-image img,
+   .members .members-details .members-image img {
+      width: 100%;
+       height: 100%;
+      object-fit: cover;
+   }
+   .channel .channel-details {
+      flex-wrap: wrap;
+      flex-direction: row-reverse;
+   
+      max-width: 70rem;
+      margin: 6rem;
+   }
+   .servers .servers-info,
+   .channel .channel-details .channel-info,
+   .members .members-details .members-info {
+      width: 21rem;
+   }
+   .members .members-details{
+      display: flex;
+      flex-direction: row;
+
+   }
+   .connection .connection-details {
+      flex-wrap: wrap;
+      flex-direction: row;
+      margin: auto;
+
+   }
+   .connection .connection-details .connection-info{
+      max-width: 50rem;
+
+   }
+   .connection .connection-details .connection-info h2{
+      width: 38rem;
+      align-items: center;
+      margin: auto;
+   }
+
+   .connection .connection-details .connection-info h2,
+   .connection .connection-details .connection-info p{
+      text-align: center;
+   }
+
+   footer .footer-dinamic {
+      background-color: #FFF;
+      width: auto;
+      height: auto;
+   }
+
+}
+
